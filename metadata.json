@@ -1,6 +1,6 @@
 {
-  "name": "SIP",
-  "symbol": "SIP",
+  "name": "Strawball",
+  "symbol": "STRAWBALL",
   "description": "An independent basketball-inspired experimental Solana token. Created for learning and testing. No financial value or promised returns.",
-  "image": "https://raw.githubusercontent.com/viliusbartainis/sip-token/main/sip.png"
+  "image": "https://raw.githubusercontent.com/viliusbartainis/sip-token/main/strawball.png"
 }
